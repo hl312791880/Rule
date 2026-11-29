@@ -1,15 +1,15 @@
 payload:
-  # Apple Podcasts 主站（目录 / 搜索 / 订阅 / 节目页）
+  # Apple Podcasts 主站（目錄 / 搜索 / 訂閱 / 節目頁）
   - DOMAIN-SUFFIX,podcasts.apple.com
-  # Apple Podcasts 官方短链域名
+  # Apple Podcasts 官方短鏈域名
   - DOMAIN-SUFFIX,applepodcasts.com
-  # Apple Podcasts 目录数据 API（已被第一条 SUFFIX 覆盖，单列备查）
+  # Apple Podcasts 目錄數據 API（已被第一條 SUFFIX 覆蓋，單列備查）
   - DOMAIN,amp-api.podcasts.apple.com
-  # iTunes 目录 / 订阅接口（会顺带 iTunes 商店流量）
+  # iTunes 目錄 / 訂閱接口（會順帶 iTunes 商店流量）
   - DOMAIN-SUFFIX,itunes.apple.com
-  # 苹果媒体封面图床（所有苹果媒体共用）
+  # 蘋果媒體封面圖牀（所有蘋果媒體共用）
   - DOMAIN-SUFFIX,mzstatic.com
-  # 节目托管平台 SoundOn（RSS 与音频）
+  # 節目託管平臺 SoundOn（RSS 與音頻）
   - DOMAIN-SUFFIX,soundon.fm
-  # 节目托管平台 Acast（RSS 与音频，含 feeds.acast.com）
+  # 節目託管平臺 Acast（RSS 與音頻，含 feeds.acast.com）
   - DOMAIN-SUFFIX,acast.com
