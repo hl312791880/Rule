@@ -1,37 +1,37 @@
 payload:
-  # 關鍵詞匹配：所有含 siri 的域名（Siri 相關請求）
-  - DOMAIN-KEYWORD,siri
-  # 蘋果內容分發 CDN（應用與媒體資源）
-  - DOMAIN-SUFFIX,apps.mzstatic.com
-  # iCloud 專用代理入口（Private Relay，QUIC 通道）
-  - DOMAIN-SUFFIX,mask.icloud.com
-  # iCloud 專用代理入口（HTTP/2 通道）
-  - DOMAIN-SUFFIX,mask-h2.icloud.com
-  # 蘋果定位服務域名
-  - DOMAIN-SUFFIX,ls.apple.com
-  # iCloud 網關（Apple Intelligence 雲端請求經此接入）
-  - DOMAIN-SUFFIX,gateway.icloud.com
-  # 定位服務 SSL 接口（GeoServices 地理服務）
-  - DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
-  # 專用代理節點（Cloudflare 承運）
-  - DOMAIN-SUFFIX,cp4.cloudflare.com
-  # 專用代理中繼主機名（apple-dns 側）
-  - DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
-  # 專用代理中繼（Fastly 承運）
-  - DOMAIN-SUFFIX,apple-relay.fastly-edge.com
-  # 專用代理中繼（Cloudflare 承運）
-  - DOMAIN-SUFFIX,apple-relay.cloudflare.com
-  # 專用代理中繼（蘋果自營）
-  - DOMAIN-SUFFIX,apple-relay.apple.com
-  # Siri 語音與智能處理後端
+  # Siri 後端服務器（Siri 與聽寫請求）
+  - DOMAIN,guzzoni.apple.com
+  # 搜索服務後端（Siri、聚焦、查詢、Safari、新聞、信息、音樂）
   - DOMAIN-SUFFIX,smoot.apple.com
-  # 專用代理 DNS 主機名（mask.icloud.com 的解析目標）
-  - DOMAIN,mask.apple-dns.net
-  # 專用代理 DNS 測試主機名
-  - DOMAIN,mask-t.apple-dns.net
+  # Siri 聯網搜索接口（searchtoold 生產環境，天氣/新聞/知識問答）
+  - DOMAIN,api-siri-prod.apple.com
+  # Siri 種子服務（測試/預發佈通道）
+  - DOMAIN,seed.siri.apple.com
+  # Apple Intelligence 擴展中繼（蘋果自營）
+  - DOMAIN,apple-relay.apple.com
+  # 私有云計算 PCC 中繼（Cloudflare 承運）
+  - DOMAIN,apple-relay.cloudflare.com
+  # 私有云計算 PCC 中繼（Fastly 承運）
+  - DOMAIN,apple-relay.fastly-edge.com
+  # 私有云計算 PCC 節點（Cloudflare 承運）
+  - DOMAIN,cp4.cloudflare.com
+  # 專用代理中繼主機名（apple-dns 側）
+  - DOMAIN,apple-relay.mask.apple-dns.net
   # 專用代理 API 接口（iCloud 側）
   - DOMAIN,mask-api.icloud.com
-  # 專用代理 API 接口（apple-dns 側）
-  - DOMAIN,mask-api.fe.apple-dns.net
-  # Siri 後端服務器
-  - DOMAIN,guzzoni.apple.com
+  # 專用代理 API 接口（apple-dns 側，fe2 入口）
+  - DOMAIN,mask-api.fe2.apple-dns.net
+  # 專用代理中繼（Akamai 承運）
+  - DOMAIN,apple-relay.akamaized.net
+  # 私有云計算 PCC 承運中繼（Cloudflare，carry 通道）
+  - DOMAIN,apple-carry-relay.cloudflare.com
+  # 定位服務 SSL 接口（GeoServices 地理服務）
+  - DOMAIN,gspe1-ssl.ls.apple.com
+  # iCloud 網關（Apple Intelligence 雲端請求經此接入）
+  - DOMAIN,gateway.icloud.com
+  # iCloud 連通性探測端點
+  - DOMAIN,probe.icloud.com
+  # iCloud 指標上報（服務遙測統計）
+  - DOMAIN,metrics.icloud.com
+  # Wi-Fi 定位輔助服務（WPS）
+  - DOMAIN,wps.apple.com
